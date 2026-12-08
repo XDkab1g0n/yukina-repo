@@ -12,9 +12,10 @@
 | [world/locations](world/locations/) | 城市場所與生活空間 |
 | [world/history](world/history/) | 歷史事件與各時期人物狀態 |
 | [world/items](world/items/) | 獨立道具 |
+| [editorial](editorial/) | 作者維護用之版本沿革、設計決策與舊稿溯源（非寫作正文設定） |
 
 十八歲雪奈：[sakuya-yukina](world/characters/sakuya-yukina/)；導航員：[navigator](world/characters/navigator/)。
 
-原文件分拆後保留章節編號及歷史來源註記；同一主題目錄下的分卷共同構成原設定。歷史來源註記中的舊稿名稱僅為溯源，不代表舊稿屬於現行正典。
+歷史修訂沿革、世界觀決策與舊稿溯源收錄於 [editorial](editorial/)；該目錄內的舊稿名稱僅為溯源紀錄，不代表舊稿屬於現行正典。
 
 初始遷移來源：[yukina-zero-night @ ae3c9a988650](https://github.com/XDkab1g0n/yukina-zero-night/tree/ae3c9a98865011730e19c1e21152bab351f06371)。

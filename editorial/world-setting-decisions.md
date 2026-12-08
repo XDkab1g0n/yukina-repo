@@ -1,4 +1,6 @@
-# established rules and open questions
+# 世界觀確立規則與設計決策紀錄（作者維護用）
+
+> 本檔自原 `world/setting/established-rules-and-open-questions.md` 移至 `editorial/`，保留 Q1–Q27 世界觀決策日誌、待展開清單、專題索引與 v0.1–v0.5 版本沿革（Q20 之「監控網碎片化與資訊死角」亦已明文補入 [technology-and-infrastructure.md](../world/setting/technology-and-infrastructure.md) §3.2）。
 
 ## 10｜已確立的世界規則與待續議題
 
@@ -63,12 +65,12 @@
 
 | 領域 | 主要文件 |
 |---|---|
-| 主角的身體、能力、身分與生活 | `../characters/sakuya-yukina/`、`../history/sakuya-yukina/timeline/` |
-| 異能、仿生人、義體與特殊科技 | `../characters/todo-jessica/`、`../characters/yamanashi-ruri/`、`../characters/hoshino-natsune/`、`../characters/sonoya-sayo/` |
-| 國家特務體系與地下契約秩序 | `../organizations/yatagarasu/`、`../organizations/ouroboros/` |
-| 地點、街區及具體場所 | `../locations/kamiyama-high-school.md`、`../locations/ravens-nest.md`、`../locations/oracle-bar.md`、`../locations/sakuya-residence.md` |
-| 私人載具、日常與戰術交通 | `../items/night-patroller.md` |
-| 其他人物、場所及歷史 | `../characters/`、`../locations/`、`../history/` |
+| 主角的身體、能力、身分與生活 | `../world/characters/sakuya-yukina/`、`../world/history/sakuya-yukina/timeline/` |
+| 異能、仿生人、義體與特殊科技 | `../world/characters/todo-jessica/`、`../world/characters/yamanashi-ruri/`、`../world/characters/hoshino-natsune/`、`../world/characters/sonoya-sayo/` |
+| 國家特務體系與地下契約秩序 | `../world/organizations/yatagarasu/`、`../world/organizations/ouroboros/` |
+| 地點、街區及具體場所 | `../world/locations/kamiyama-high-school.md`、`../world/locations/ravens-nest.md`、`../world/locations/oracle-bar.md`、`../world/locations/sakuya-residence.md` |
+| 私人載具、日常與戰術交通 | `../world/items/night-patroller.md` |
+| 其他人物、場所及歷史 | `../world/characters/`、`../world/locations/`、`../world/history/` |
 
 ## 12｜版本沿革
 

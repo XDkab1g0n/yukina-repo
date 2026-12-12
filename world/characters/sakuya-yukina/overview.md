@@ -31,3 +31,13 @@
 
 本目錄採混合式記述：身分、能力、裝備與權限以清楚的文字、條列及表格記述；人格、動態、關係與對話則重在交代動機及反應如何發生。場面與行為例子提供可能性，新的具體表現仍取決於當下情境。
 
+## 依主題查找
+
+- 人物：[§15 速覽](character-summary.md) · [§1 身分與身體本質](identity-and-physiology.md) · [§3 人格](personality-and-dialogue.md) · [§4 對話與即時反應](personality-and-dialogue.md#4-對話與即時反應) · [§14 重要關係](relationships.md)
+- 身體：[§2 外觀與動態](appearance-and-clothing.md) · [§2.4 身體部位與舊傷](appearance-and-clothing.md#24-身體部位) · [§2.5 痛覺、組織修復與藥物耐受](appearance-and-clothing.md#25-生理能力與恢復) · [§12 疲勞、傷勢與資源](injuries-and-resource-limits.md)
+- 日常與穿著：[§5 校園與私人生活](school-and-private-life.md) · [§2.6 衣櫃](appearance-and-clothing.md#26-衣櫃與穿搭) · [§5.3 便裝與低調行動](school-and-private-life.md#53-便裝與低調行動)
+- 工作：[§6 銀色幽靈](silver-ghost.md) · [§7 零夜](zero-night.md) · [銜尾蛇與八咫烏的契約衝突](../../organizations/ouroboros/silver-ghost-status-and-yatagarasu-conflicts.md#十與八咫烏的衝突處理) · [零夜契約與身分保密](../../organizations/yatagarasu/zero-night-contract-and-identity-secrecy.md)
+- 戰鬥：[§8.1 全領域能力與臨場巧思](combat-abilities-and-techniques.md#81-定位與全領域能力) · [§8.2 身體性能、極速與防禦](combat-abilities-and-techniques.md#82-身體性能極速與防禦) · [§8.3 戰鬥技藝](combat-abilities-and-techniques.md#83-戰鬥技藝)
+- 裝備：[§10.1 共用武裝](equipment/shared-weapons.md) · [§10.2 銀色幽靈](equipment/silver-ghost.md) · [§10.3 零夜](equipment/zero-night.md) · [§11 樞紐功能](equipment/hub.md)與[控制權](equipment/hub-security-and-authority.md) · [導航員](../navigator/profile.md)
+- 歷史：[§13 過去與現在](history-and-development.md) · [年齡與年表](../../history/sakuya-yukina/timeline/chronology.md)
+

@@ -1,5 +1,7 @@
 # 6. 銀色幽靈
 
+[§5.3 便裝與低調行動](school-and-private-life.md#53-便裝與低調行動) · [§10.2 銀色幽靈裝備](equipment/silver-ghost.md) · [銜尾蛇契約邊界](../../organizations/ouroboros/silver-ghost-status-and-yatagarasu-conflicts.md#雙方邊界) · [與八咫烏的衝突處理](../../organizations/ouroboros/silver-ghost-status-and-yatagarasu-conflicts.md#十與八咫烏的衝突處理)
+
 ## 6.1 身分核心
 
 銀色幽靈是雪奈最自由、最個人，也最能容納表演欲與即興興致的戰鬥面向。地下世界認識的，是一個快得異常、漂亮得異常、非常會玩、很難預測，又偏偏很愛說話的少女。她真正有能力在精銳隊伍的火力與陣形之間來去自如，把原本有組織的交戰一步步變成由自己主導的遊戲。

@@ -1,6 +1,6 @@
 # 送葬者｜喪鐘戰術小隊
 
-> 歷史主管：喪鐘時期的小隊編制、成員與關係。制度見《death-knell.md》，雪奈個人底盤與階段分見《../history/sakuya-yukina/death-knell/common/》、《../history/sakuya-yukina/death-knell/early/》、《../history/sakuya-yukina/death-knell/pallbearers/》與《../history/sakuya-yukina/death-knell/warrant-officer/》。
+> 本檔記載喪鐘時期的小隊編制、成員與關係。制度見《death-knell.md》，雪奈的共通設定與各時期經歷分見《../history/sakuya-yukina/death-knell/common/》、《../history/sakuya-yukina/death-knell/early/》、《../history/sakuya-yukina/death-knell/pallbearers/》與《../history/sakuya-yukina/death-knell/warrant-officer/》。
 
 ## 1. 定位與歷代編制
 
@@ -45,6 +45,6 @@
 
 ## 4. 共同生活與歷史
 
-天堂之門、正規軍徵調（含綾瀨市戰役）與煉獄坩堝是重要共同歷史。戰功帶來點數及裝備改善，使隊員的專業能真正分擔幽靈的負荷。他們會競爭、抱怨、彼此利用，也會在熟悉後用實際行動表達信任。雪奈可在基地探望傷員、閒聊、鬥嘴或關心裝備。隊員仍是有各自人生與危險特質的個體。
+天堂之門、正規軍徵調（含綾瀨市戰役）與煉獄坩堝是重要共同歷史。隊員們靠戰功攢了點數，換到更好的裝備，各自的專長也逐漸派上用場，替幽靈分擔了不少工作。他們會競爭、抱怨、彼此利用，也會在熟悉後用實際行動表達信任。雪奈可在基地探望傷員、閒聊、鬥嘴或關心裝備。隊員們各有自己的生活，也各有危險的一面。
 
 Sigma的獨有角色（含火花）及同名人物不視為本小隊成員；其原始情節另見早期素材索引。

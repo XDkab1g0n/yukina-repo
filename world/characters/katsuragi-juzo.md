@@ -17,4 +17,4 @@
 
 他對雪奈的態度逐步軟化，既有長期接觸形成的熟悉與有限關心，也有對戰力的重視。兩人常鬥嘴：雪奈嫌會議冗長，葛城為她的違規、抱怨或過度消耗頭痛。她敢質疑他的命令及嘲笑他的外觀，他有時會責罵，有時也會批准她的私人需求。葛城的軍事利益與控制觀仍然存在，這段關係不等同於自由人的平等合作。
 
-他理解雪奈的自然人身體及技術本身已有難以複製的價值，沒有以永久改造創造其能力。緒方博士在准尉後正式導入虛像。葛城與緒方的分工、白噪程序及執行環設定分見《../history/sakuya-yukina/death-knell/common/》、《../history/sakuya-yukina/death-knell/early/》、《../history/sakuya-yukina/death-knell/pallbearers/》與《../history/sakuya-yukina/death-knell/warrant-officer/》。赦免前後具體立場與後續私人關係留待前傳。
+他清楚雪奈天生的體質和練就的技藝已經極難複製。她這身本事並非他透過永久改造賦予的。緒方博士在雪奈升任准尉後正式導入虛像。葛城與緒方的分工、白噪程序及執行環設定分見《../history/sakuya-yukina/death-knell/common/》、《../history/sakuya-yukina/death-knell/early/》、《../history/sakuya-yukina/death-knell/pallbearers/》與《../history/sakuya-yukina/death-knell/warrant-officer/》。赦免前後具體立場與後續私人關係留待前傳。

@@ -1,6 +1,6 @@
 # 喪鐘｜特殊戰術執行部隊
 
-> 適用於雪奈十六至十七歲的喪鐘及監管假釋歷史。制度主管檔；雪奈個人底盤與階段分見《../history/sakuya-yukina/death-knell/common/》、《../history/sakuya-yukina/death-knell/early/》、《../history/sakuya-yukina/death-knell/pallbearers/》與《../history/sakuya-yukina/death-knell/warrant-officer/》。
+> 適用於雪奈十六至十七歲的喪鐘及監管假釋歷史。制度主檔；雪奈的共通設定與各時期經歷分見《../history/sakuya-yukina/death-knell/common/》、《../history/sakuya-yukina/death-knell/early/》、《../history/sakuya-yukina/death-knell/pallbearers/》與《../history/sakuya-yukina/death-knell/warrant-officer/》。
 
 ## 1. 定位
 
